@@ -1,0 +1,27 @@
+{
+  "name": "english-center-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for English learning center",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "tunnel": "ngrok http 3000"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "lodash": "^4.17.21",
+    "lowdb": "^1.0.0",
+    "moment": "^2.29.4",
+    "node-cron": "^3.0.3",
+    "node-telegram-bot-api": "^0.67.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "@types/node-telegram-bot-api": "^0.64.14",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
